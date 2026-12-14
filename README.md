@@ -5,7 +5,7 @@ Som Matess a od roku 2021 sa starám o IT v malých a stredných firmách. Cieľ
 ### Čo robím
 
 - externú správu IT a monitoring
-- servery (Linux aj Windows, Proxmox, VMware, Hyper-V)
+- servery (Linux aj Windows)
 - siete a VPN medzi pobočkami
 - Microsoft 365: e-maily, SharePoint, Teams
 - šifrované zálohy mimo firmy
@@ -20,4 +20,4 @@ Väčšina mojej práce je v súkromných repozitároch, lebo ide o projekty pre
 
 Ak riešite IT vo firme a nechcete na to zamestnať človeka na plný úväzok, ozvite sa.
 
-**Web:** [matess.sk](https://matess.sk) · **Telefón / WhatsApp:** +421 910 656 957
+**Web:** [matess.sk](https://matess.sk) · 
